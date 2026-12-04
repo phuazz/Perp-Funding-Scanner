@@ -48047,6 +48047,11 @@
     "FOXCONNUSDT: PENDING_TRADING -> TRADING",
     "MEDIATEKUSDT: PENDING_TRADING -> TRADING"
    ]
+  },
+  {
+   "ts_utc": "2026-12-04T00:08:18.224611+00:00",
+   "n": 252,
+   "unchanged": true
   }
  ]
 }
