@@ -51699,6 +51699,36 @@
     "DAMDUSDT: PENDING_TRADING -> TRADING",
     "NVDUSDT: PENDING_TRADING -> TRADING"
    ]
+  },
+  {
+   "ts_utc": "2026-12-09T13:51:11.343346+00:00",
+   "n": 256,
+   "unchanged": true
+  },
+  {
+   "ts_utc": "2026-12-10T00:48:13.202111+00:00",
+   "n": 256,
+   "unchanged": true
+  },
+  {
+   "ts_utc": "2026-12-12T00:32:29.769854+00:00",
+   "n": 256,
+   "unchanged": true
+  },
+  {
+   "ts_utc": "2026-12-12T17:03:36.258547+00:00",
+   "n": 256,
+   "unchanged": true
+  },
+  {
+   "ts_utc": "2026-12-13T01:18:14.222281+00:00",
+   "n": 256,
+   "unchanged": true
+  },
+  {
+   "ts_utc": "2026-12-14T11:29:43.868688+00:00",
+   "n": 256,
+   "unchanged": true
   }
  ]
 }
