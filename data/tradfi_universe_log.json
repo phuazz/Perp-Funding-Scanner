@@ -57322,6 +57322,11 @@
     "GBPUSDUSDC: PENDING_TRADING -> TRADING",
     "USDJPYUSDC: PENDING_TRADING -> TRADING"
    ]
+  },
+  {
+   "ts_utc": "2026-12-20T12:19:44.125036+00:00",
+   "n": 268,
+   "unchanged": true
   }
  ]
 }
