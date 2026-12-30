@@ -63184,6 +63184,11 @@
    "status_changes": [
     "FLEXUSDT: TRADING -> SETTLING"
    ]
+  },
+  {
+   "ts_utc": "2026-12-30T12:07:42.108536+00:00",
+   "n": 274,
+   "unchanged": true
   }
  ]
 }
